@@ -34,6 +34,13 @@ const Hero = ({ scrollToSection }) => {
             >
               View Projects
             </button>
+            <a
+              href={personalInfo.resume}
+              download
+              className="btn btn-outline"
+            >
+              Download Resume
+            </a>
           </div>
         </div>
 

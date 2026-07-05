@@ -17,19 +17,34 @@ const Projects = ({ isVisible }) => {
           <div key={project.id} className="project-card">
             <div className="project-content">
               <div className="project-header">
-                <span className="project-icon">{project.icon}</span>
+                {project.iconImage ? (
+                  <img src={project.iconImage} alt="" className="project-icon-image" />
+                ) : (
+                  <span className="project-icon">{project.icon}</span>
+                )}
                 <span className="project-year">{project.year}</span>
               </div>
               <h3>{project.title}</h3>
               <p className="project-description">{project.description}</p>
+              {project.highlights && (
+                <ul className="project-highlights">
+                  {project.highlights.map((point, i) => (
+                    <li key={i}>{point}</li>
+                  ))}
+                </ul>
+              )}
               <div className="project-tech">
                 {project.tech.map((tech, index) => (
                   <span key={index} className="tech-tag">{tech}</span>
                 ))}
               </div>
-              <a href={project.github} target="_blank" rel="noopener noreferrer" className="project-link">
-                View Code <span className="arrow">→</span>
-              </a>
+              {project.github ? (
+                <a href={project.github} target="_blank" rel="noopener noreferrer" className="project-link">
+                  View Code <span className="arrow">→</span>
+                </a>
+              ) : (
+                <span className="project-link project-link-disabled">Private Project</span>
+              )}
             </div>
           </div>
         ))}

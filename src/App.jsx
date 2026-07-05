@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Experience from './components/Experience';
+import Education from './components/Education';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import './App.css';
@@ -17,7 +18,7 @@ function App() {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
 
-      const sections = ['home', 'skills', 'projects', 'experience', 'contact'];
+      const sections = ['home', 'skills', 'projects', 'experience', 'education', 'contact'];
       const current = sections.find(section => {
         const element = document.getElementById(section);
         if (element) {
@@ -70,6 +71,7 @@ function App() {
       <Skills isVisible={visibleSections.has('skills')} />
       <Projects isVisible={visibleSections.has('projects')} />
       <Experience isVisible={visibleSections.has('experience')} />
+      <Education isVisible={visibleSections.has('education')} />
       <Contact isVisible={visibleSections.has('contact')} />
       <Footer />
     </div>
