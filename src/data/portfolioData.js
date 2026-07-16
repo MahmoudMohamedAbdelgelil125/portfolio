@@ -159,7 +159,7 @@ export const experiences = [
   {
     title: "Back End Developer",
     company: "Limitless Labs Egypt — Part-time · Hybrid",
-    period: "Mar 2026 – Present",
+    period: "Mar 2026 – Jul 2026",
     points: [
       "Contributed to backend development of a high-tech MVP at Limitless Labs Egypt, focusing on scalable architecture",
       "Developed backend services using Python and Django, enhancing API response time by 15–25%",
@@ -170,7 +170,7 @@ export const experiences = [
   {
     title: ".NET Backend Trainee",
     company: "Route — Internship · On-site",
-    period: "Nov 2025 – Present",
+    period: "Nov 2025 – Jul 2026",
     points: [
       "Developed RESTful APIs using ASP.NET Core Web API",
       "Designed and managed SQL Server databases (ERD, CRUD, stored procedures, indexing)",
