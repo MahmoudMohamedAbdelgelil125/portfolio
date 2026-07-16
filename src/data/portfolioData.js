@@ -9,7 +9,7 @@ export const personalInfo = {
   github: "https://github.com/mahmoudmohamedabdelgelil125",
   linkedin: "https://www.linkedin.com/in/mahmoud-mohamed-9097a8280/",
   photo: `${import.meta.env.BASE_URL}images/photo-linkedin.jpeg`,
-  resume: `${import.meta.env.BASE_URL}resume/Mahmoud-Mohamed-Resume.pdf`,
+  resume: `${import.meta.env.BASE_URL}resume/Mahmoud_Mohamed_Resume.pdf`,
 };
 
 export const stats = [
