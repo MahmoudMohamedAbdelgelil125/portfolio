@@ -3,7 +3,7 @@ export const personalInfo = {
   title: "Backend Engineer",
   tagline: "Building Scalable Backend Systems",
   description:
-    "Senior Computer Science student at Nile University specializing in scalable backend systems. Experienced in .NET, Django, and building intelligent, high-performance applications that solve real problems.",
+    "Graduate Computer Science student at Nile University specializing in scalable backend systems. Experienced in .NET, Django, and building intelligent, high-performance applications that solve real problems.",
   email: "mahmoudmohamedabdelgelil@gmail.com",
   phone: "+20 106 520 8514",
   github: "https://github.com/mahmoudmohamedabdelgelil125",
